@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>TikTok sign-in · Rise Today Quote</title><style>body{margin:0;background:#FFF4EC;color:#2A1A15;font:17px/1.6 Georgia,serif}
+header{background:#C2412B;color:#FFF4EC;padding:28px 16px;text-align:center}header h1{margin:0;font:italic 600 34px Georgia,serif}
+header p{margin:4px 0 0;font:600 12px Arial,sans-serif;letter-spacing:.4em}main{max-width:720px;margin:0 auto;padding:28px 16px 48px}
+code{display:block;word-break:break-all;background:#fff;border:1px solid #e6cfc2;border-radius:8px;padding:14px;font:15px/1.5 Menlo,Consolas,monospace}
+button{margin-top:12px;font:600 15px Arial,sans-serif;background:#C2412B;color:#FFF4EC;border:0;border-radius:8px;padding:10px 18px;cursor:pointer}
+.err{color:#A8342A}</style><link rel="icon" href="favicon.png"></head><body><header><h1>rise today</h1><p>QUOTE</p></header><main>
+<h2>TikTok sign-in</h2><div id="out"><p>Waiting for TikTok…</p></div>
+<script>
+var q=new URLSearchParams(location.search),c=q.get("code"),e=q.get("error"),o=document.getElementById("out");
+function esc(s){return String(s).replace(/[&<>"]/g,function(x){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[x]})}
+if(c){o.innerHTML='<p>Signed in. Copy this code and give it to Claude in the Rise Today project. It works once and expires in a few minutes.</p><code id="c">'+esc(c)+'</code><button id="b">Copy code</button>';
+ document.getElementById("b").onclick=function(){navigator.clipboard.writeText(c).then(function(){document.getElementById("b").textContent="Copied"})};}
+else if(e){o.innerHTML='<p class="err">TikTok said: '+esc(e)+' '+esc(q.get("error_description")||"")+'</p><p>Please try the sign-in again.</p>';}
+else{o.innerHTML='<p>This page shows the code TikTok sends back after you sign in. Nothing to do here right now.</p>';}
+</script></main></body></html>
